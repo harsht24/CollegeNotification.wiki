@@ -1,1 +1,1 @@
-Welcome to the CollegeNotification wiki!
+## Welcome to the College Notification wiki!
