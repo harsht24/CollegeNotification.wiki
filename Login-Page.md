@@ -1,7 +1,7 @@
 ### Signing up in CNS app.
 
-Facility for sign up is only for the Teachers. Where they have to enter their Name, Email and Password which will be saved in the firebase database
+Signing up or registering on CNS is very easy. Teacher or other admin just require their Name, Email id, Employeee ID and need to create a password for their account. It is very easy process and hardly takes much time.
 
 ### Signing into CNS app.
 
-Facility for sign up is only for the Teachers, where they have to enter their allocted employee id and password which will be send to firebase database and will be checked if they are correct or not or if it exists or not.
+Signing into the app is also a simple process as the user just need to add their employee id and the password of their respective account.The Employee Id and password are then matched with the Firebase Firestore database which grants permission to sign into the app.
