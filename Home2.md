@@ -1,2 +1,2 @@
 # College Notification System
- ![](C:\Users\HARSH\Downloads\logo cns.png)
+ ![logo](C:\Users\HARSH\Downloads\logo cns.png)
